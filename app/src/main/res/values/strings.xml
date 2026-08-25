@@ -1,3 +1,22 @@
 <resources>
     <string name="app_name">Fragment-Auth-Flow</string>
+    
+    <!-- Login Screen -->
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Please sign in to continue</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Password</string>
+    <string name="action_login">Login</string>
+    <string name="action_go_to_register">Don\'t have an account? Register</string>
+
+    <!-- Register Screen -->
+    <string name="register_title">Create Account</string>
+    <string name="register_subtitle">Sign up to get started</string>
+    <string name="name_hint">Full Name</string>
+    <string name="action_register">Register</string>
+
+    <!-- Main Screen -->
+    <string name="welcome_text">Welcome!</string>
+    <string name="default_email">user@example.com</string>
+    <string name="action_logout">Logout</string>
 </resources>

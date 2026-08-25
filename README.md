@@ -5,7 +5,7 @@
 A modern Android pet project demonstrating how to implement an authentication flow using Fragments and Material Design 3.
 
 ## 📱 Preview
-![Fragment Auth Flow Preview](https://repository-images.githubusercontent.com/1345690573/b629d327-dc8f-49b0-94d0-b9711ea6526a)
+![Fragment Auth Flow Preview](assets/images/preview.png)
 
 ## 🌟 Features
 * **Modern UI**: Built with Material Design 3 guidelines.

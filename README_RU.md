@@ -5,7 +5,7 @@
 Современный Android пет-проект, демонстрирующий реализацию потока авторизации с использованием фрагментов (Fragments) и Material Design 3.
 
 ## 📱 Превью
-![Превью проекта Fragment Auth Flow](https://repository-images.githubusercontent.com/1345690573/b629d327-dc8f-49b0-94d0-b9711ea6526a)
+![Превью проекта Fragment Auth Flow](assets/images/preview.png)
 
 ## 🌟 Особенности
 * **Современный UI**: Построен на основе гайдлайнов Material Design 3.
